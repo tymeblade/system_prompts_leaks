@@ -1,0 +1,36 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@vocab": "https://github.com/tymeblade/ai-operating-baseline/ns#",
+    "aob": "https://github.com/tymeblade/ai-operating-baseline/ns#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "bt3": "https://tymeblade.dev/ns/balanced-base3#"
+  },
+  "@id": "aob:audit/om12/system_prompts_leaks",
+  "@type": "aob:PythonArtifactAuditManifest",
+  "aob:ruleId": "OM-12",
+  "aob:repository": "tymeblade/system_prompts_leaks",
+  "aob:auditedCommit": "0cacd78",
+  "aob:auditedAt": "2026-12-13T20:02:00-08:00",
+  "aob:governanceSubmissionMode": "PR_OWNER_MERGE_ARCHIVE_SPECIAL_CASE",
+  "aob:jsonLdDialect": "JSON-LD 1.1 + JSON-LD-star (@annotation)",
+  "aob:pythonPolicy": "Projection-only (preferred canonical stack -> Python 3.15t-noGIL+ -> platform Python); never Python-first.",
+  "aob:artifacts": [
+    {
+      "@id": "aob:artifact/system_prompts_leaks/.github/scripts/accumulate-traffic.py",
+      "aob:path": ".github/scripts/accumulate-traffic.py",
+      "aob:gate1ModelStatus": "UNMODELED_NEEDS_UPWARD_PROJECTION",
+      "aob:gate2PlatformRequiresPython": true,
+      "aob:gate3Classification": "PLATFORM_CONSTRAINED_PYTHON_PROJECTION",
+      "bt3:status": 0,
+      "aob:remediation": "Archive-maintenance software component ONLY (leak contents untouched). Lift behavior upward into SysML v2/KerML; retain as platform-constrained GitHub Actions Python projection only if required, otherwise replace with preferred-stack analog.",
+      "@annotation": {
+        "prov:generatedAtTime": "2026-12-13T20:02:00-08:00",
+        "bt3:gate1": 0,
+        "bt3:gate3": 0
+      },
+      "aob:platformConstraint": "GitHub Actions archive traffic-accumulation workflow (pending Gate-2 confirmation after upward SysML v2/KerML modeling)."
+    }
+  ],
+  "aob:scopeNotes": "SPECIAL CASE: Leak archive contents are strictly OUT OF SCOPE and untouched. OM-12 applies ONLY to the archive-maintenance software (.github/scripts/accumulate-traffic.py), which MUST be properly modeled in SysML v2/KerML and evaluated under Gate 2."
+}
