@@ -30,6 +30,8 @@ Used as the definitive source in:
 
 | What | Date | Link |
 |------|------|------|
+| **ChatGPT Skydive** | December&nbsp;22,&nbsp;2026 | [ChatGPT Skydive system prompt](OpenAI/skydive.md) |
+| **Claude Opus 5.6 and Sonnet 5.6** | December&nbsp;22,&nbsp;2026 | [Claude Opus 5.6 system prompt](Anthropic/claude-opus-5.6.md) · [Sonnet 5.6](Anthropic/claude-sonnet-5.6.md) · [Claude Code (Opus 5.6)](Anthropic/claude-code/claude-code-opus-5.6.md) · [Claude Code (Sonnet 5.6)](Anthropic/claude-code/claude-code-sonnet-5.6.md) |
 | **Claude Science** | December&nbsp;17,&nbsp;2026 | [Claude Science system prompt and tools](Anthropic/claude-science/claude-science.md) · [Skills](Anthropic/claude-science/skills/) |
 | **Claude Duet** | December&nbsp;17,&nbsp;2026 | [Claude Duet system prompt](Anthropic/claude-duet/claude-duet.md) · [Thread Claude](Anthropic/claude-duet/claude-duet-thread.md) · [Morning brief](Anthropic/claude-duet/claude-duet-morning-brief.md) · [Check-in](Anthropic/claude-duet/claude-duet-check-in.md) · [Skills](Anthropic/claude-duet/skills/) |
 | **Claude Projects** | December&nbsp;17,&nbsp;2026 | [Claude Projects - Thread Claude system prompt](Anthropic/claude-projects/claude-projects-thread-claude.md) · [Coordinator](Anthropic/claude-projects/claude-projects-coordinator.md) |
@@ -40,8 +42,6 @@ Used as the definitive source in:
 | **GPT-6.3 Astra (Codex)** | December&nbsp;13,&nbsp;2026 | [GPT-6.3-Astra Codex system prompt](OpenAI/Codex/gpt-6.3-astra.md) · [Persistent mode](OpenAI/Codex/persistent-mode.md) |
 | **GPT-6.2 Astra and Sol (Codex)** | December&nbsp;13,&nbsp;2026 | [GPT-6.2-Astra Codex system prompt](OpenAI/Codex/gpt-6.2-astra.md) · [Sol](OpenAI/Codex/gpt-6.2-sol.md) |
 | **GLM-5.4 (chat.z.ai)** | December&nbsp;10,&nbsp;2026 | [GLM-5.4 system prompt](GLM/glm-5.4.md) · [Skills](GLM/skills/) |
-| **Gemini 4 Hydrogen, Neon and Carbon** | December&nbsp;9,&nbsp;2026 | [Gemini 4 system prompt](Google/gemini-4-hydrogen-neon-carbon.md) · [Skills](Google/skills/) |
-| **Antigravity subagents** | December&nbsp;7,&nbsp;2026 | [Antigravity subagent system prompts](Google/antigravity/agents/) |
 
 ---
 ## Anthropic — Claude
@@ -51,6 +51,8 @@ Used as the definitive source in:
 | Model | Prompt | Captured |
 |-------|--------|----------|
 | **Claude Fable 5.2** | [Claude Fable 5.2 system prompt](Anthropic/claude-fable-5.2.md) | December 17, 2026 |
+| **Claude Opus 5.6** | [Claude Opus 5.6 system prompt](Anthropic/claude-opus-5.6.md) | December 22, 2026 |
+| **Claude Sonnet 5.6** | [Claude Sonnet 5.6 system prompt](Anthropic/claude-sonnet-5.6.md) | December 22, 2026 |
 | **Claude Haiku 5.5** | [Claude Haiku 5.5 system prompt](Anthropic/claude-haiku-5.5.md) | December 17, 2026 |
 | **Claude Sonnet 5.5** | [Claude Sonnet 5.5 system prompt](Anthropic/claude-sonnet-5.5.md) | December 17, 2026 |
 | **Claude Opus 5.5** | [Claude Opus 5.5 system prompt](Anthropic/claude-opus-5.5.md) | December 17, 2026 |
@@ -58,7 +60,7 @@ Used as the definitive source in:
 | **Claude Projects** | [Claude Projects - Thread Claude system prompt](Anthropic/claude-projects/claude-projects-thread-claude.md) · [Coordinator](Anthropic/claude-projects/claude-projects-coordinator.md) | December 17, 2026 |
 | Claude voice mode | [Claude voice mode system prompt](Anthropic/claude-voice-mode.md) | October 25, 2026 |
 | Visualize | [Imagine visual creation suite](Anthropic/visualize.md) | December 2, 2026 |
-| Reasoning effort | [Claude reasoning effort values](Anthropic/reasoning-effort.md) | November 23, 2026 |
+| Reasoning effort | [Claude reasoning effort values](Anthropic/reasoning-effort.md) | December 22, 2026 |
 | Anthropic reminders | [Claude.ai Anthropic reminders](Anthropic/anthropic-reminders.md) | November 24, 2026 |
 
 <details><summary>More</summary>
@@ -82,31 +84,33 @@ Used as the definitive source in:
 
 | Component | Prompt | Captured |
 |-----------|--------|----------|
-| **Claude Code** | [Claude Code system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-fable-5.2.md) | December&nbsp;20,&nbsp;2026 |
+| **Claude Code** | [Claude Code system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-fable-5.2.md) | December&nbsp;22,&nbsp;2026 |
 | **Claude Code Desktop** | [Claude Code desktop app system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-desktop-fable-5.2.md) | December&nbsp;17,&nbsp;2026 |
 | **Claude Code on the web (cloud)** | [Claude Code on the web (cloud) system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-cloud-fable-5.2.md) | December&nbsp;17,&nbsp;2026 |
-| **Claude Code -p mode** | [Claude Code headless system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-headless-fable-5.2.md) | December&nbsp;20,&nbsp;2026 |
-| **Claude Code Mode** | [Claude Code Mode system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-code-mode-fable-5.2.md) | December&nbsp;20,&nbsp;2026 |
-| **Opus 5.5** | [Claude Code system prompt (Opus 5.5)](Anthropic/claude-code/claude-code-opus-5.5.md) | December&nbsp;20,&nbsp;2026 |
-| **Sonnet 5.5** | [Claude Code system prompt (Sonnet 5.5)](Anthropic/claude-code/claude-code-sonnet-5.5.md) | December&nbsp;20,&nbsp;2026 |
-| **Haiku 5.5** | [Claude Code system prompt (Haiku 5.5)](Anthropic/claude-code/claude-code-haiku-5.5.md) | December&nbsp;20,&nbsp;2026 |
-| Skills & prompts | [Claude Code skills](Anthropic/claude-code/skills) · [Other prompts](Anthropic/claude-code/prompts) | December&nbsp;20,&nbsp;2026 |
-| Subagents | [Claude Code subagent system prompts](Anthropic/claude-code/agents) | December&nbsp;18,&nbsp;2026 |
+| **Claude Code -p mode** | [Claude Code headless system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-headless-fable-5.2.md) | December&nbsp;22,&nbsp;2026 |
+| **Claude Code Mode** | [Claude Code Mode system prompt (Fable 5.2)](Anthropic/claude-code/claude-code-code-mode-fable-5.2.md) | December&nbsp;22,&nbsp;2026 |
+| **Opus 5.6** | [Claude Code system prompt (Opus 5.6)](Anthropic/claude-code/claude-code-opus-5.6.md) | December&nbsp;22,&nbsp;2026 |
+| **Sonnet 5.6** | [Claude Code system prompt (Sonnet 5.6)](Anthropic/claude-code/claude-code-sonnet-5.6.md) | December&nbsp;22,&nbsp;2026 |
+| **Opus 5.5** | [Claude Code system prompt (Opus 5.5)](Anthropic/claude-code/claude-code-opus-5.5.md) | December&nbsp;22,&nbsp;2026 |
+| **Sonnet 5.5** | [Claude Code system prompt (Sonnet 5.5)](Anthropic/claude-code/claude-code-sonnet-5.5.md) | December&nbsp;22,&nbsp;2026 |
+| **Haiku 5.5** | [Claude Code system prompt (Haiku 5.5)](Anthropic/claude-code/claude-code-haiku-5.5.md) | December&nbsp;22,&nbsp;2026 |
+| Skills & prompts | [Claude Code skills](Anthropic/claude-code/skills) · [Other prompts](Anthropic/claude-code/prompts) | December&nbsp;22,&nbsp;2026 |
+| Subagents | [Claude Code subagent system prompts](Anthropic/claude-code/agents) | December&nbsp;22,&nbsp;2026 |
 | Claude Code for VS Code | [VS Code extension context prompt](Anthropic/claude-code/claude-code-for-vs-code.md) | November&nbsp;20,&nbsp;2026 |
 
 <details><summary>More</summary>
 
 | Component | Prompt | Captured |
 |-----------|--------|----------|
-| Fable 5.1 | [Claude Code system prompt (Fable 5.1)](Anthropic/claude-code/claude-code-fable-5.1.md) | December 20, 2026 |
-| Opus 5 | [Claude Code system prompt (Opus 5)](Anthropic/claude-code/claude-code-opus-5.md) | December 20, 2026 |
-| Fable 5 | [Claude Code system prompt (Fable 5)](Anthropic/claude-code/claude-code-fable-5.md) | December 20, 2026 |
-| Opus 4.8 | [Claude Code system prompt (Opus 4.8)](Anthropic/claude-code/claude-code-opus-4.8.md) | December 20, 2026 |
-| Sonnet 5 | [Claude Code system prompt (Sonnet 5)](Anthropic/claude-code/claude-code-sonnet-5.md) | December 20, 2026 |
-| Opus 4.7 | [Claude Code system prompt (Opus 4.7)](Anthropic/claude-code/claude-code-opus-4.7.md) | December 20, 2026 |
-| Opus 4.6 | [Claude Code system prompt (Opus 4.6)](Anthropic/claude-code/claude-code-opus-4.6.md) | December 20, 2026 |
-| Sonnet 4.6 | [Claude Code system prompt (Sonnet 4.6)](Anthropic/claude-code/claude-code-sonnet-4.6.md) | December 20, 2026 |
-| Haiku 4.5 | [Claude Code system prompt (Haiku 4.5)](Anthropic/claude-code/claude-code-haiku-4.5.md) | December 20, 2026 |
+| Fable 5.1 | [Claude Code system prompt (Fable 5.1)](Anthropic/claude-code/claude-code-fable-5.1.md) | December 22, 2026 |
+| Opus 5 | [Claude Code system prompt (Opus 5)](Anthropic/claude-code/claude-code-opus-5.md) | December 22, 2026 |
+| Fable 5 | [Claude Code system prompt (Fable 5)](Anthropic/claude-code/claude-code-fable-5.md) | December 22, 2026 |
+| Opus 4.8 | [Claude Code system prompt (Opus 4.8)](Anthropic/claude-code/claude-code-opus-4.8.md) | December 22, 2026 |
+| Sonnet 5 | [Claude Code system prompt (Sonnet 5)](Anthropic/claude-code/claude-code-sonnet-5.md) | December 22, 2026 |
+| Opus 4.7 | [Claude Code system prompt (Opus 4.7)](Anthropic/claude-code/claude-code-opus-4.7.md) | December 22, 2026 |
+| Opus 4.6 | [Claude Code system prompt (Opus 4.6)](Anthropic/claude-code/claude-code-opus-4.6.md) | December 22, 2026 |
+| Sonnet 4.6 | [Claude Code system prompt (Sonnet 4.6)](Anthropic/claude-code/claude-code-sonnet-4.6.md) | December 22, 2026 |
+| Haiku 4.5 | [Claude Code system prompt (Haiku 4.5)](Anthropic/claude-code/claude-code-haiku-4.5.md) | December 22, 2026 |
 | Docs assistant | [docs.claude.com assistant instructions](Anthropic/claude-code/claude-code-docs-assistant.md) | June 3, 2026 |
 
 </details>
@@ -157,6 +161,7 @@ Used as the definitive source in:
 |-------|--------|----------|
 | **ChatGPT 5.6 Sol** | [ChatGPT 5.6 system prompt (Sol, extra high)](OpenAI/gpt-5.6-sol.md) | August&nbsp;22,&nbsp;2026 |
 | **GPT-Live-1.1** | [ChatGPT and Codex voice system prompts (frontend, backend, task coordinator)](OpenAI/gpt-live-1.1.md) | October&nbsp;29,&nbsp;2026 |
+| **ChatGPT Skydive** | [ChatGPT Skydive system prompt](OpenAI/skydive.md) | December&nbsp;22,&nbsp;2026 |
 | Voice modes | [ChatGPT advanced voice mode system prompt](OpenAI/gpt-4o-advanced-voice-mode.md) · [Legacy voice mode](OpenAI/gpt-4o-legacy-voice-mode.md) | May&nbsp;7,&nbsp;2025 |
 | **ChatGPT Dots** | [Dreamer system prompt](OpenAI/dots/dreamer.md) · [Voice](OpenAI/dots/voice.md) · [Tools](OpenAI/dots/tools.md) · [Available skills](OpenAI/dots/available-skills.md) · [Skills](OpenAI/dots/skills/) | October&nbsp;5,&nbsp;2026 |
 | Personalities | [ChatGPT personality instructions](OpenAI/chatgpt-personality-instructions.md) | July&nbsp;17,&nbsp;2026 |
